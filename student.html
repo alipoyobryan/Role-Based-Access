@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <span class="badge student">student</span>
+    <h2>Student Dashboard</h2>
+    <p id="welcome"></p>
+    <ul>
+      <li>View my grades</li>
+      <li>See assignments</li>
+      <li>Submit work</li>
+    </ul>
+    <button class="logout" onclick="logout()">Logout</button>
+  </div>
+  <script src="auth.js"></script>
+  <script>protectPage("student");</script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+*{box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#f0f2f5;margin:0;display:flex;justify-content:center;align-items:center;min-height:100vh}
+.card{background:#fff;padding:32px;border-radius:10px;box-shadow:0 2px 12px rgba(0,0,0,.1);width:100%;max-width:420px}
+h1,h2{margin-top:0}
+input{width:100%;padding:10px;margin:8px 0 16px;border:1px solid #ccc;border-radius:6px}
+button{padding:10px 16px;border:0;border-radius:6px;background:#2563eb;color:#fff;cursor:pointer;width:100%}
+button:hover{background:#1d4ed8}
+.logout{background:#dc2626;margin-top:20px}
+.error{color:#dc2626;margin-bottom:10px;min-height:18px}
+.hint{font-size:13px;color:#555;background:#f7f7f7;padding:10px;border-radius:6px;margin-top:16px}
+ul{padding-left:20px}
+.badge{display:inline-block;padding:3px 10px;border-radius:12px;color:#fff;font-size:12px}
+.admin{background:#7c3aed}.teacher{background:#059669}.student{background:#d97706}

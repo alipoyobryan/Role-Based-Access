@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login - RBAC</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <h1>Login</h1>
+    <div id="error" class="error"></div>
+    <label>Username</label>
+    <input type="text" id="username" placeholder="Enter username">
+    <label>Password</label>
+    <input type="password" id="password" placeholder="Enter password">
+    <button id="loginBtn">Login</button>
+    <div class="hint">
+      <b>Demo accounts:</b><br>
+      admin / admin123<br>
+      teacher / teacher123<br>
+      student / student123
+    </div>
+  </div>
+
+  <script src="auth.js"></script>
+  <script>
+    redirectIfLoggedIn();
+    function handleLogin() {
+      const u = document.getElementById("username").value.trim();
+      const p = document.getElementById("password").value;
+      if (!login(u, p)) document.getElementById("error").textContent = "Invalid username or password.";
+    }
+    document.getElementById("loginBtn").addEventListener("click", handleLogin);
+    document.addEventListener("keydown", e => { if (e.key === "Enter") handleLogin(); });
+  </script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Teacher Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <span class="badge teacher">teacher</span>
+    <h2>Teacher Dashboard</h2>
+    <p id="welcome"></p>
+    <ul>
+      <li>View class list</li>
+      <li>Post grades</li>
+      <li>Create assignments</li>
+    </ul>
+    <button class="logout" onclick="logout()">Logout</button>
+  </div>
+  <script src="auth.js"></script>
+  <script>protectPage("teacher");</script>
+</body>
+</html>
